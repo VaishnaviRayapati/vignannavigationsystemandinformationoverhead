@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 240 100% 99%;
+    --foreground: 240 10% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 10%;
+
+    --primary: 280 90% 60%;
+    --primary-foreground: 0 0% 100%;
+    
+    --primary-glow: 280 90% 70%;
+
+    --secondary: 340 82% 62%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 180 70% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 142 76% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --muted: 240 10% 95%;
+    --muted-foreground: 240 5% 45%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 10% 90%;
+    --input: 240 10% 90%;
+    --ring: 280 90% 60%;
+
+    --radius: 1rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(280 90% 60%), hsl(340 82% 62%));
+    --gradient-secondary: linear-gradient(135deg, hsl(340 82% 62%), hsl(38 92% 50%));
+    --gradient-hero: linear-gradient(135deg, hsl(280 90% 60%) 0%, hsl(180 70% 50%) 50%, hsl(340 82% 62%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(180 70% 50%), hsl(142 76% 45%));
+    
+    --shadow-soft: 0 4px 20px -4px hsla(280, 90%, 60%, 0.2);
+    --shadow-glow: 0 0 50px hsla(280, 90%, 70%, 0.4);
+    --shadow-neon: 0 0 20px hsla(340, 82%, 62%, 0.6), 0 0 40px hsla(340, 82%, 62%, 0.4);
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  .dark {
+    --background: 240 20% 8%;
+    --foreground: 240 10% 98%;
+
+    --card: 240 20% 10%;
+    --card-foreground: 240 10% 98%;
+
+    --popover: 240 20% 10%;
+    --popover-foreground: 240 10% 98%;
+
+    --primary: 280 90% 65%;
+    --primary-foreground: 0 0% 100%;
+    
+    --primary-glow: 280 90% 75%;
+
+    --secondary: 340 82% 68%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 180 70% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 142 76% 50%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 55%;
+    --warning-foreground: 0 0% 100%;
+
+    --muted: 240 15% 20%;
+    --muted-foreground: 240 10% 70%;
+
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 15% 20%;
+    --input: 240 15% 20%;
+    --ring: 280 90% 65%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(280 90% 65%), hsl(340 82% 68%));
+    --gradient-secondary: linear-gradient(135deg, hsl(340 82% 68%), hsl(38 92% 55%));
+    --gradient-hero: linear-gradient(135deg, hsl(280 90% 65%) 0%, hsl(180 70% 55%) 50%, hsl(340 82% 68%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(180 70% 55%), hsl(142 76% 50%));
+    
+    --shadow-soft: 0 4px 20px -4px hsla(280, 90%, 65%, 0.3);
+    --shadow-glow: 0 0 50px hsla(280, 90%, 75%, 0.5);
+    --shadow-neon: 0 0 20px hsla(340, 82%, 68%, 0.7), 0 0 40px hsla(340, 82%, 68%, 0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

@@ -1,0 +1,11 @@
+project_id = "isfzdidnibawgimqhdzt"
+
+[api]
+enabled = true
+port = 54321
+
+[functions.campus-chat]
+verify_jwt = false
+
+[functions.create-event]
+verify_jwt = false
